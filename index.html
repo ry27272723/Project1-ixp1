@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alicia Jia - Racing Profile</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background Animation -->
+    <div class="bg-animation">
+        <div class="racing-line"></div>
+        <div class="racing-line"></div>
+        <div class="racing-line"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-text">ALICIA</span>
+            <span class="logo-accent">JIA</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#stats">STATS</a></li>
+            <li><a href="#gallery">GALLERY</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+        </ul>
+        <div class="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="glitch-wrapper">
+                <h1 class="glitch" data-text="ALICIA JIA">ALICIA JIA</h1>
+            </div>
+            <p class="subtitle">PROFESSIONAL RACER • SPEED ENTHUSIAST • CHAMPION</p>
+            <div class="speed-meter">
+                <div class="speed-indicator"></div>
+                <span class="speed-text">0 KM/H</span>
+            </div>
+            <button class="cta-button" id="readyBtn">
+                <span>READY TO RACE</span>
+                <div class="button-glow"></div>
+            </button>
+        </div>
+        <div class="hero-decoration">
+            <div class="circle-decoration pink"></div>
+            <div class="circle-decoration blue"></div>
+            <div class="circle-decoration yellow"></div>
+            <div class="circle-decoration green"></div>
+        </div>
+        <div class="hero-squares">
+            <div class="square-decoration pink"></div>
+            <div class="square-decoration blue"></div>
+            <div class="square-decoration yellow"></div>
+            <div class="square-decoration green"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-line"></span>
+                ABOUT ME
+                <span class="title-line"></span>
+            </h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-frame">
+                        <div class="image-placeholder">
+                            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                                <path fill="#FF0080" d="M45.7,-76.6C58.9,-69.7,69.3,-56.5,76.8,-41.8C84.4,-27.1,89.1,-10.9,88.2,5.1C87.3,21.1,80.8,36.8,70.5,48.9C60.2,61,46.1,69.5,31.1,74.8C16.1,80.1,0.2,82.2,-16.3,80.9C-32.8,79.6,-49.9,74.9,-63.4,65.1C-76.9,55.3,-86.8,40.4,-90.3,24.2C-93.8,8,-90.9,-9.5,-83.8,-24.5C-76.7,-39.5,-65.4,-51.9,-52.1,-58.9C-38.8,-65.9,-23.4,-67.5,-7.8,-66.3C7.8,-65.1,32.5,-83.5,45.7,-76.6Z" transform="translate(100 100)" />
+                            </svg>
+                            <div class="profile-icon">AJ</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <p class="bio">驱动激情，速度为伴。我是Alicia Jia，一位专注于极速与精准的职业赛车手。在赛道上，每一秒都是对极限的挑战，每一次弯道都是技术与勇气的完美结合。</p>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="156">0</span>
+                            <span class="stat-label">RACES</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="43">0</span>
+                            <span class="stat-label">WINS</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="87">0</span>
+                            <span class="stat-label">PODIUMS</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="5">0</span>
+                            <span class="stat-label">CHAMPIONSHIPS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section id="stats" class="stats-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-line"></span>
+                PERFORMANCE STATS
+                <span class="title-line"></span>
+            </h2>
+            <div class="performance-grid">
+                <div class="performance-card">
+                    <div class="card-icon">🏁</div>
+                    <h3>TOP SPEED</h3>
+                    <p class="performance-value">328 KM/H</p>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 85%"></div>
+                    </div>
+                </div>
+                <div class="performance-card">
+                    <div class="card-icon">⚡</div>
+                    <h3>0-100 KM/H</h3>
+                    <p class="performance-value">2.8 SEC</p>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 92%"></div>
+                    </div>
+                </div>
+                <div class="performance-card">
+                    <div class="card-icon">🎯</div>
+                    <h3>BEST LAP</h3>
+                    <p class="performance-value">1:42.385</p>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 95%"></div>
+                    </div>
+                </div>
+                <div class="performance-card">
+                    <div class="card-icon">🏆</div>
+                    <h3>WIN RATE</h3>
+                    <p class="performance-value">27.6%</p>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 78%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-line"></span>
+                RACING MOMENTS
+                <span class="title-line"></span>
+            </h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" style="background: linear-gradient(135deg, #FF0080, #FF8C00);">
+                    <div class="gallery-overlay">
+                        <p>Championship Victory 2024</p>
+                    </div>
+                </div>
+                <div class="gallery-item" style="background: linear-gradient(135deg, #00F5FF, #0080FF);">
+                    <div class="gallery-overlay">
+                        <p>Monaco Grand Prix</p>
+                    </div>
+                </div>
+                <div class="gallery-item" style="background: linear-gradient(135deg, #FFD700, #FFA500);">
+                    <div class="gallery-overlay">
+                        <p>Podium Finish</p>
+                    </div>
+                </div>
+                <div class="gallery-item" style="background: linear-gradient(135deg, #00FF88, #00CC66);">
+                    <div class="gallery-overlay">
+                        <p>Track Day Practice</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-line"></span>
+                GET IN TOUCH
+                <span class="title-line"></span>
+            </h2>
+            <div class="contact-content">
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="YOUR NAME" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="YOUR EMAIL" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="YOUR MESSAGE" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">
+                        SEND MESSAGE
+                        <div class="button-glow"></div>
+                    </button>
+                </form>
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h3>EMAIL</h3>
+                        <p>alicia.jia@racing.com</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>SOCIAL MEDIA</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link">INSTAGRAM</a>
+                            <a href="#" class="social-link">TWITTER</a>
+                            <a href="#" class="social-link">YOUTUBE</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 Alicia Jia Racing. All rights reserved.</p>
+        <p class="footer-tagline">BORN TO RACE • BUILT FOR SPEED</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
