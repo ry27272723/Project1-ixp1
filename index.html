@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>答案之书 - The Book of Answers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 左侧圆形颜色选择器 -->
+        <div class="color-selector left">
+            <button class="color-btn circle" data-color="pink" aria-label="粉色主题"></button>
+            <button class="color-btn circle" data-color="blue" aria-label="蓝色主题"></button>
+            <button class="color-btn circle" data-color="yellow" aria-label="黄色主题"></button>
+            <button class="color-btn circle" data-color="green" aria-label="绿色主题"></button>
+        </div>
+
+        <!-- 中间蛋糕区域 -->
+        <div class="main-content">
+            <div class="cake-container">
+                <!-- 箭头指示器 -->
+                <div class="arrow-indicator">
+                    <div class="arrow"></div>
+                </div>
+
+                <!-- 蛋糕上层 -->
+                <div class="cake-top">
+                    <div class="cake-filling">
+                        <div class="question-area">
+                            <p class="instruction">在心中默念你的问题...</p>
+                            <div class="answer-display hidden">
+                                <p class="answer-text"></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cake-cream">
+                        <span class="cream-circle"></span>
+                        <span class="cream-circle"></span>
+                        <span class="cream-circle"></span>
+                        <span class="cream-circle"></span>
+                        <span class="cream-circle"></span>
+                    </div>
+                </div>
+
+                <!-- 蛋糕下层 -->
+                <div class="cake-bottom">
+                    <div class="cake-base">
+                        <div class="cake-cream bottom">
+                            <span class="cream-circle"></span>
+                            <span class="cream-circle"></span>
+                            <span class="cream-circle"></span>
+                            <span class="cream-circle"></span>
+                            <span class="cream-circle"></span>
+                            <span class="cream-circle"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 蛋糕盘子 -->
+                <div class="cake-plate"></div>
+            </div>
+
+            <!-- Ready按钮 -->
+            <button class="ready-btn" id="readyBtn">
+                <span class="btn-text">READY</span>
+            </button>
+        </div>
+
+        <!-- 右侧方形颜色选择器 -->
+        <div class="color-selector right">
+            <button class="color-btn square" data-color="pink" aria-label="粉色主题"></button>
+            <button class="color-btn square" data-color="blue" aria-label="蓝色主题"></button>
+            <button class="color-btn square" data-color="yellow" aria-label="黄色主题"></button>
+            <button class="color-btn square" data-color="green" aria-label="绿色主题"></button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
